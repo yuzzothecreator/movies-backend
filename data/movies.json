@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "title": "Inception",
+    "year": 2010,
+    "genre": ["Action", "Sci-Fi"],
+    "director": "Christopher Nolan",
+    "rating": 8.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/oYuLEt3zBCxgLUVsjTy3AHyWkol.jpg",
+    "description": "A thief who steals corporate secrets through dream-sharing technology is offered a chance at redemption."
+  },
+  {
+    "id": "2",
+    "title": "The Dark Knight",
+    "year": 2008,
+    "genre": ["Action", "Crime"],
+    "director": "Christopher Nolan",
+    "rating": 9.0,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+    "description": "Batman faces the Joker, a criminal mastermind who plunges Gotham into chaos."
+  },
+  {
+    "id": "3",
+    "title": "Interstellar",
+    "year": 2014,
+    "genre": ["Adventure", "Drama", "Sci-Fi"],
+    "director": "Christopher Nolan",
+    "rating": 8.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
+    "description": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival."
+  },
+  {
+    "id": "4",
+    "title": "The Matrix",
+    "year": 1999,
+    "genre": ["Action", "Sci-Fi"],
+    "director": "Lana Wachowski",
+    "rating": 8.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg",
+    "description": "A computer hacker learns about the true nature of reality and his role in the war against its controllers."
+  },
+  {
+    "id": "5",
+    "title": "Dune",
+    "year": 2021,
+    "genre": ["Sci-Fi", "Adventure"],
+    "director": "Denis Villeneuve",
+    "rating": 8.0,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/d5NXSklXo0qyIYkgV94XAgMIckC.jpg",
+    "description": "A noble family becomes embroiled in a war for control over the galaxy's most valuable asset."
+  },
+  {
+    "id": "6",
+    "title": "Parasite",
+    "year": 2019,
+    "genre": ["Drama", "Thriller"],
+    "director": "Bong Joon-ho",
+    "rating": 8.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
+    "description": "Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan."
+  }
+]
